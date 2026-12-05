@@ -1,0 +1,20 @@
+{
+  "name": "jsonrpcserver",
+  "package": "jsonrpcserver",
+  "version": "1.0.0",
+  "title": "مكتبة jsonrpcserver — مكتبة jsonrpcserver للغة APL للغة APL",
+  "description": "مكتبة jsonrpcserver للغة APL. كلمات عربية للغة APL تلف حزمة jsonrpcserver.",
+  "entry": "jsonrpcserver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonrpcserver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonrpcserver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonrpcserver"
+}
